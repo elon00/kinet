@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms kinet_reentrancy_blocked
+#print axioms kinet_underpaid_rejected
+#print axioms kinet_zero_owner_rejected
+#print axioms kinet_mint_preserves_cap
+#print axioms kinet_mint_conserves_supply_diff
+end LeanVerify
